@@ -26,6 +26,32 @@
       "version": "v1.2.1",
       "category": "Tools",
       "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b"
+    },
+    {
+      "id": "lpz-framegen",
+      "name": "LPZ Framegen",
+      "filename": "lpz-framegen_v1.3.3.elf",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.3/lpz_framegen.elf",
+      "source": "https://github.com/Lilpez/LPZ-Framegen/releases",
+      "source_direct": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.3/lpz_framegen.elf",
+      "description": "Frame generation 30 -> 60 FPS for PPSA38500 (needs lossless.pack from LPZ-Lossless-Builder)",
+      "last_update": "2026-12-03",
+      "version": "v1.3.3",
+      "category": "Game Enhancements",
+      "checksum": "5eec7e41b02d955b07a0c2c146a424a6ba47f5770d4c8f8e2ed782cbdfada04b"
+    },
+    {
+      "id": "ps5-mvfg",
+      "name": "ps5-mvfg",
+      "filename": "ps5-mvfg_v0.9.elf",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
+      "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
+      "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
+      "description": "Frame generation for PS5/PS5 Pro (30 -> 60, 40 -> 120 fps) with in-game menu, auto-launcher",
+      "last_update": "2026-12-04",
+      "version": "v0.9",
+      "category": "Game Enhancements",
+      "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e"
     }
   ]
 }
