@@ -9,6 +9,14 @@
       "asset": "^kstuff\\.elf$",
       "description": "Kernel payload with FPKG support (FW 1.00–13.60)",
       "category": "Kernel & Exploits"
+    },
+    {
+      "id": "prosperomgr",
+      "name": "Prospero Manager",
+      "repo": "notmaj0r/ProsperoMgr",
+      "asset": "^ProsperoMgr\\.elf$",
+      "description": "All-in-one manager for your PS5 (files, PKG install, games, media)",
+      "category": "Tools"
     }
   ]
 }
