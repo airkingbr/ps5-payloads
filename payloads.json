@@ -2,19 +2,6 @@
   "name": "AirKing Payloads",
   "payloads": [
     {
-      "id": "kstuff-ng",
-      "name": "kstuff-ng",
-      "filename": "kstuff-ng_v1.04.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
-      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
-      "description": "Kernel payload with FPKG support (FW 1.00–13.60)",
-      "last_update": "2026-12-04",
-      "version": "v1.04",
-      "category": "Kernel & Exploits",
-      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00"
-    },
-    {
       "id": "prosperomgr",
       "name": "Prospero Manager",
       "filename": "prosperomgr_v1.2.1.elf",
