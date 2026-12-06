@@ -17,6 +17,22 @@
       "asset": "^ProsperoMgr\\.elf$",
       "description": "All-in-one manager for your PS5 (files, PKG install, games, media)",
       "category": "Tools"
+    },
+    {
+      "id": "lpz-framegen",
+      "name": "LPZ Framegen",
+      "repo": "Lilpez/LPZ-Framegen",
+      "asset": "^lpz_framegen\\.elf$",
+      "description": "Frame generation 30 -> 60 FPS for PPSA38500 (needs lossless.pack from LPZ-Lossless-Builder)",
+      "category": "Game Enhancements"
+    },
+    {
+      "id": "ps5-mvfg",
+      "name": "ps5-mvfg",
+      "repo": "Swordpdf/ps5-mvfg",
+      "asset": "^auto-mvfg120\\.elf$",
+      "description": "Frame generation for PS5/PS5 Pro (30 -> 60, 40 -> 120 fps) with in-game menu, auto-launcher",
+      "category": "Game Enhancements"
     }
   ]
 }
