@@ -4,14 +4,28 @@
     {
       "id": "kstuff-ng",
       "name": "kstuff-ng",
-      "filename": "kstuff-ng_v1.01.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.01/kstuff.elf",
+      "filename": "kstuff-ng_v1.04.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
       "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.01/kstuff.elf",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
       "description": "Kernel payload with FPKG support (FW 1.00–13.60)",
-      "last_update": "2026-11-30",
-      "version": "v1.01",
-      "category": "Kernel & Exploits"
+      "last_update": "2026-12-04",
+      "version": "v1.04",
+      "category": "Kernel & Exploits",
+      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00"
+    },
+    {
+      "id": "prosperomgr",
+      "name": "Prospero Manager",
+      "filename": "prosperomgr_v1.2.1.elf",
+      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
+      "source": "https://github.com/notmaj0r/ProsperoMgr/releases",
+      "source_direct": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
+      "description": "All-in-one manager for your PS5 (files, PKG install, games, media)",
+      "last_update": "2026-11-15",
+      "version": "v1.2.1",
+      "category": "Tools",
+      "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b"
     }
   ]
 }
