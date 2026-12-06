@@ -1,0 +1,14 @@
+{
+  "name": "GBTI Payloads",
+  "include_prereleases": false,
+  "sources": [
+    {
+      "id": "kstuff-ng",
+      "name": "kstuff-ng",
+      "repo": "EchoStretch/kstuff-ng",
+      "asset": "^kstuff\\.elf$",
+      "description": "Kernel payload with FPKG support (FW 1.00–13.60)",
+      "category": "Kernel & Exploits"
+    }
+  ]
+}
