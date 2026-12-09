@@ -33,6 +33,14 @@
       "asset": "^nexHEN-PS5\\.elf$",
       "description": "Homebrew enabler for PS5 built on open source projects",
       "category": "Kernel & Exploits"
+    },
+    {
+      "id": "fps-global",
+      "name": "FPS Global",
+      "repo": "GustaDevPS5/fps-global-releases",
+      "asset": "^FPS-Global-v[0-9.]+-PS5.*\\.elf$",
+      "description": "FPS/resolution game patches (GTA VI and others), quality and performance modes (FW 9.60+)",
+      "category": "Game Enhancements"
     }
   ]
 }
