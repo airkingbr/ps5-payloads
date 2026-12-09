@@ -25,6 +25,14 @@
       "asset": "^auto-mvfg120\\.elf$",
       "description": "Frame generation for PS5/PS5 Pro (30 -> 60, 40 -> 120 fps) with in-game menu, auto-launcher",
       "category": "Game Enhancements"
+    },
+    {
+      "id": "nexhen",
+      "name": "nexHEN",
+      "repo": "ItsJokerZz/nexHEN",
+      "asset": "^nexHEN-PS5\\.elf$",
+      "description": "Homebrew enabler for PS5 built on open source projects",
+      "category": "Kernel & Exploits"
     }
   ]
 }
