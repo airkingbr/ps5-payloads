@@ -52,6 +52,19 @@
       "version": "v1.00",
       "category": "Kernel & Exploits",
       "checksum": "197bf3959d973f1b159c1b3acb9f00dd98e0657864d4c19a592304fd994077b0"
+    },
+    {
+      "id": "fps-global",
+      "name": "FPS Global",
+      "filename": "fps-global_v1.0.3.elf",
+      "url": "https://github.com/GustaDevPS5/fps-global-releases/releases/download/v1.0.3/FPS-Global-v1.0.3-PS5-13.60.elf",
+      "source": "https://github.com/GustaDevPS5/fps-global-releases/releases",
+      "source_direct": "https://github.com/GustaDevPS5/fps-global-releases/releases/download/v1.0.3/FPS-Global-v1.0.3-PS5-13.60.elf",
+      "description": "FPS/resolution game patches (GTA VI and others), quality and performance modes (FW 9.60+)",
+      "last_update": "2026-12-08",
+      "version": "v1.0.3",
+      "category": "Game Enhancements",
+      "checksum": "b1bda8dbae78e9ddc9f59b0206ddddec62d39bf4c581e072425abea821101670"
     }
   ]
 }
