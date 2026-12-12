@@ -41,6 +41,14 @@
       "asset": "^FPS-Global-v[0-9.]+-PS5.*\\.elf$",
       "description": "FPS/resolution game patches (GTA VI and others), quality and performance modes (FW 9.60+)",
       "category": "Game Enhancements"
+    },
+    {
+      "id": "pc5",
+      "name": "PC5",
+      "repo": "bornaradusin/PC5",
+      "asset": "^PPSA11018\\.zip$",
+      "description": "PC games launcher (Wine/DXVK/VKD3D) - app package PPSA11018, some games need kstuff-ng SUD",
+      "category": "Apps"
     }
   ]
 }
