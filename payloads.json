@@ -65,6 +65,19 @@
       "version": "v1.0.3",
       "category": "Game Enhancements",
       "checksum": "b1bda8dbae78e9ddc9f59b0206ddddec62d39bf4c581e072425abea821101670"
+    },
+    {
+      "id": "pc5",
+      "name": "PC5",
+      "filename": "pc5_v2.6.2.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2/PPSA11018.zip",
+      "source": "https://github.com/bornaradusin/PC5/releases",
+      "source_direct": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2/PPSA11018.zip",
+      "description": "PC games launcher (Wine/DXVK/VKD3D) - app package PPSA11018, some games need kstuff-ng SUD",
+      "last_update": "2026-12-11",
+      "version": "v2.6.2",
+      "category": "Apps",
+      "checksum": "8028730c856ce069fe8edf689dab9a507fe03f972c9eda226eea77332a57ff22"
     }
   ]
 }
