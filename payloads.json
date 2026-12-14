@@ -78,6 +78,19 @@
       "version": "v2.6.2",
       "category": "Apps",
       "checksum": "8028730c856ce069fe8edf689dab9a507fe03f972c9eda226eea77332a57ff22"
+    },
+    {
+      "id": "phx-save-tool",
+      "name": "PhX Save Tool",
+      "filename": "phx-save-tool_1.003.000.pkg",
+      "url": "https://github.com/Phoenixx1202/PhX-Save-Tool/releases/download/1.003.000/Save-Tool-Manager-1.003.000.pkg",
+      "source": "https://github.com/Phoenixx1202/PhX-Save-Tool/releases",
+      "source_direct": "https://github.com/Phoenixx1202/PhX-Save-Tool/releases/download/1.003.000/Save-Tool-Manager-1.003.000.pkg",
+      "description": "Save Tool Manager: backup/restore saves and trophies (USB, FTP, Google Drive, OneDrive, Dropbox) - app package",
+      "last_update": "2026-12-12",
+      "version": "1.003.000",
+      "category": "Files & Saves",
+      "checksum": "0d1a3bab2d6f880a46fcc2b754417a6f7a58904b0da8b2d2e5f1a22e5641c2e8"
     }
   ]
 }
