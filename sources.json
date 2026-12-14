@@ -49,6 +49,14 @@
       "asset": "^PPSA11018\\.zip$",
       "description": "PC games launcher (Wine/DXVK/VKD3D) - app package PPSA11018, some games need kstuff-ng SUD",
       "category": "Apps"
+    },
+    {
+      "id": "phx-save-tool",
+      "name": "PhX Save Tool",
+      "repo": "Phoenixx1202/PhX-Save-Tool",
+      "asset": "^(?!.*_Media).*\\.pkg$",
+      "description": "Save Tool Manager: backup/restore saves and trophies (USB, FTP, Google Drive, OneDrive, Dropbox) - app package",
+      "category": "Files & Saves"
     }
   ]
 }
