@@ -43,15 +43,15 @@
     {
       "id": "nexhen",
       "name": "nexHEN",
-      "filename": "nexhen_v1.05.elf",
-      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.05/nexHEN-PS5.elf",
+      "filename": "nexhen_v1.10.elf",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.10/nexHEN-PS5.elf",
       "source": "https://github.com/ItsJokerZz/nexHEN/releases",
-      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.05/nexHEN-PS5.elf",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.10/nexHEN-PS5.elf",
       "description": "Homebrew enabler for PS5 built on open source projects",
-      "last_update": "2026-12-09",
-      "version": "v1.05",
+      "last_update": "2026-12-13",
+      "version": "v1.10",
       "category": "Kernel & Exploits",
-      "checksum": "d4e5c8bcd550c7a7c23605956150e5b265505a59e83fde33406493e01676e7d1"
+      "checksum": "7ca88ac3bb30e45476188df820c33b652bb245baf06f8c910ea5a714c26e131b"
     },
     {
       "id": "fps-global",
