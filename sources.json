@@ -41,6 +41,15 @@
       "asset": "^FPS-Global-v[0-9.]+-PS5.*\\.elf$",
       "description": "FPS/resolution game patches (GTA VI and others), quality and performance modes (FW 9.60+)",
       "category": "Game Enhancements"
+    },
+    {
+      "id": "prospero-receiver",
+      "name": "Prospero Receiver",
+      "host": "gitea.com",
+      "repo": "Sloppysteaks/Prospero-Sender-Ultra",
+      "asset": "^prospero-receiver-payload-.*\\.elf$",
+      "description": "Receiver for Prospero Sender Ultra: high-speed PC-to-PS5 transfers and stream installs to M.2 (needs Windows app)",
+      "category": "Networking & Servers"
     }
   ]
 }
