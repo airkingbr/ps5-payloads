@@ -65,6 +65,19 @@
       "version": "v1.0.3",
       "category": "Game Enhancements",
       "checksum": "b1bda8dbae78e9ddc9f59b0206ddddec62d39bf4c581e072425abea821101670"
+    },
+    {
+      "id": "prospero-receiver",
+      "name": "Prospero Receiver",
+      "filename": "prospero-receiver_v0.57.elf",
+      "url": "https://gitea.com/Sloppysteaks/Prospero-Sender-Ultra/releases/download/v0.57/prospero-receiver-payload-0.57.elf",
+      "source": "https://gitea.com/Sloppysteaks/Prospero-Sender-Ultra/releases",
+      "source_direct": "https://gitea.com/Sloppysteaks/Prospero-Sender-Ultra/releases/download/v0.57/prospero-receiver-payload-0.57.elf",
+      "description": "Receiver for Prospero Sender Ultra: high-speed PC-to-PS5 transfers and stream installs to M.2 (needs Windows app)",
+      "last_update": "2026-12-13",
+      "version": "v0.57",
+      "category": "Networking & Servers",
+      "checksum": "3365af184ed02c24ddabcb272ebb4ffa886e1e3beb572ce19c71a80e1b8d4997"
     }
   ]
 }
