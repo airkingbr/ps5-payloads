@@ -14,12 +14,19 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 UA = "ps5-payloads-updater"
 
 
+def api_base(host):
+    if host == "github.com":
+        return "https://api.github.com"
+    return f"https://{host}/api/v1"  # Gitea/Forgejo
+
+
 def api(url):
     req = urllib.request.Request(url, headers={
-        "Accept": "application/vnd.github+json",
+        "Accept": "application/json",
         "User-Agent": UA,
     })
-    if TOKEN:
+    # O token do GitHub so vai para a API do GitHub.
+    if TOKEN and url.startswith("https://api.github.com/"):
         req.add_header("Authorization", f"Bearer {TOKEN}")
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.load(r)
@@ -31,17 +38,19 @@ def download(url):
         return r.read()
 
 
-def pick_release(repo, include_pre):
+def pick_release(host, repo, include_pre):
+    base = f"{api_base(host)}/repos/{repo}/releases"
     if not include_pre:
-        return api(f"https://api.github.com/repos/{repo}/releases/latest")
-    for rel in api(f"https://api.github.com/repos/{repo}/releases?per_page=20"):
+        return api(f"{base}/latest")
+    for rel in api(f"{base}?per_page=20&limit=20"):
         if not rel.get("draft"):
             return rel
     raise RuntimeError("nenhum release encontrado")
 
 
 def build_entry(src, include_pre, old):
-    rel = pick_release(src["repo"], src.get("include_prereleases", include_pre))
+    host = src.get("host", "github.com")
+    rel = pick_release(host, src["repo"], src.get("include_prereleases", include_pre))
     tag = rel["tag_name"]
     pattern = re.compile(src["asset"])
     asset = next((a for a in rel.get("assets", []) if pattern.search(a["name"])), None)
@@ -62,7 +71,7 @@ def build_entry(src, include_pre, old):
         "name": src.get("name", src["id"]),
         "filename": f"{src['id']}_{tag}{ext}",
         "url": asset["browser_download_url"],
-        "source": f"https://github.com/{src['repo']}/releases",
+        "source": f"https://{host}/{src['repo']}/releases",
         "source_direct": asset["browser_download_url"],
         "description": src.get("description", ""),
         "last_update": (rel.get("published_at") or rel.get("created_at") or "")[:10],
