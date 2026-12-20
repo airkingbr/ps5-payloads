@@ -50,6 +50,14 @@
       "asset": "^prospero-receiver-payload-.*\\.elf$",
       "description": "Receiver for Prospero Sender Ultra: high-speed PC-to-PS5 transfers and stream installs to M.2 (needs Windows app)",
       "category": "Networking & Servers"
+    },
+    {
+      "id": "kraken-mount",
+      "name": "Kraken Mount",
+      "repo": "quer3q/kraken-mount",
+      "asset": "^kraken-mount\\.elf$",
+      "description": "Minimalist PS5/PS4 game mounter and library manager (USB, SMB, FTP, NFS, NTFS), web UI",
+      "category": "Files & Saves"
     }
   ]
 }
