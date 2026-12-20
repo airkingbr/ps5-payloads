@@ -20,10 +20,10 @@
     },
     {
       "id": "ps5-mvfg",
-      "name": "ps5-mvfg",
-      "repo": "Swordpdf/ps5-mvfg",
-      "asset": "^auto-mvfg120\\.elf$",
-      "description": "Frame generation for PS5/PS5 Pro (30 -> 60, 40 -> 120 fps) with in-game menu, auto-launcher",
+      "name": "FGNG (ex ps5-mvfg)",
+      "repo": "Swordpdf/ps5-fgng",
+      "asset": "^ps5-fg-ng-[0-9.]+\\.elf$",
+      "description": "Frame generation for PS5/PS5 Pro (30 -> 60, 40 -> 120 fps), MOTION and FSR3, settings in game menu. Replaces ps5-mvfg (do not run both)",
       "category": "Game Enhancements"
     },
     {
