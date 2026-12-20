@@ -78,6 +78,19 @@
       "version": "v0.57",
       "category": "Networking & Servers",
       "checksum": "3365af184ed02c24ddabcb272ebb4ffa886e1e3beb572ce19c71a80e1b8d4997"
+    },
+    {
+      "id": "kraken-mount",
+      "name": "Kraken Mount",
+      "filename": "kraken-mount_v0.6.0.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.0/kraken-mount.elf",
+      "source": "https://github.com/quer3q/kraken-mount/releases",
+      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.0/kraken-mount.elf",
+      "description": "Minimalist PS5/PS4 game mounter and library manager (USB, SMB, FTP, NFS, NTFS), web UI",
+      "last_update": "2026-12-19",
+      "version": "v0.6.0",
+      "category": "Files & Saves",
+      "checksum": "a537692f940034c70371f72fada42314cddecc1500140fe1cf9df60b4f77bf83"
     }
   ]
 }
