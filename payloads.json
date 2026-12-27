@@ -130,6 +130,19 @@
       "version": "v1.06",
       "category": "Kernel & Exploits",
       "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002"
+    },
+    {
+      "id": "legacyjb",
+      "name": "LegacyJB",
+      "filename": "legacyjb_1.2.3.elf",
+      "url": "https://github.com/Phoenixx1202/LegacyJB/releases/download/1.2.3/LegacyJB_1.2.3.elf",
+      "source": "https://github.com/Phoenixx1202/LegacyJB/releases",
+      "source_direct": "https://github.com/Phoenixx1202/LegacyJB/releases/download/1.2.3/LegacyJB_1.2.3.elf",
+      "description": "Jailbreak service for supported applications (targets FW 14.42 by default)",
+      "last_update": "2026-12-25",
+      "version": "1.2.3",
+      "category": "Kernel & Exploits",
+      "checksum": "a96c4a7f2751784e72b0972c2080be432f02ed4a0844511154d46018c6d56567"
     }
   ]
 }
