@@ -104,6 +104,32 @@
       "version": "elnino-v1.0.6",
       "category": "Kernel & Exploits",
       "checksum": "6769b9d98fea6404e05abab11ba4c0409256c0bb49d50ebb9fdc66578edeead7"
+    },
+    {
+      "id": "kstuff-ng",
+      "name": "kstuff-ng (FW 13.60 and below)",
+      "filename": "kstuff-ng_v1.06.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff.elf",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff.elf",
+      "description": "Kernel payload with FPKG support - ONLY for firmware 1.00 to 13.60. Use the 14xx entry on 14.00+",
+      "last_update": "2026-12-26",
+      "version": "v1.06",
+      "category": "Kernel & Exploits",
+      "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3"
+    },
+    {
+      "id": "kstuff-ng-14xx",
+      "name": "kstuff-ng (FW 14.00 and above)",
+      "filename": "kstuff-ng-14xx_v1.06.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
+      "description": "Kernel payload with FPKG support - ONLY for firmware 14.00 to 14.42. Use the other entry on 13.60 and below",
+      "last_update": "2026-12-26",
+      "version": "v1.06",
+      "category": "Kernel & Exploits",
+      "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002"
     }
   ]
 }
