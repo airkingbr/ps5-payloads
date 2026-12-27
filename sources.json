@@ -66,6 +66,22 @@
       "asset": "^eymenhuda-elninoautoloader\\.elf$",
       "description": "Offline ElNino WebKit autoloader installer for PS5 FW 14.00-14.42 (installs to /data/elnino_autoloader)",
       "category": "Kernel & Exploits"
+    },
+    {
+      "id": "kstuff-ng",
+      "name": "kstuff-ng (FW 13.60 and below)",
+      "repo": "EchoStretch/kstuff-ng",
+      "asset": "^kstuff\\.elf$",
+      "description": "Kernel payload with FPKG support - ONLY for firmware 1.00 to 13.60. Use the 14xx entry on 14.00+",
+      "category": "Kernel & Exploits"
+    },
+    {
+      "id": "kstuff-ng-14xx",
+      "name": "kstuff-ng (FW 14.00 and above)",
+      "repo": "EchoStretch/kstuff-ng",
+      "asset": "^kstuff-14xx\\.elf$",
+      "description": "Kernel payload with FPKG support - ONLY for firmware 14.00 to 14.42. Use the other entry on 13.60 and below",
+      "category": "Kernel & Exploits"
     }
   ]
 }
