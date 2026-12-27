@@ -58,6 +58,14 @@
       "asset": "^kraken-mount\\.elf$",
       "description": "Minimalist PS5/PS4 game mounter and library manager (USB, SMB, FTP, NFS, NTFS), web UI",
       "category": "Files & Saves"
+    },
+    {
+      "id": "elnino-autoloader",
+      "name": "ElNino Autoloader",
+      "repo": "eymenhuda/elnino-autoloader",
+      "asset": "^eymenhuda-elninoautoloader\\.elf$",
+      "description": "Offline ElNino WebKit autoloader installer for PS5 FW 14.00-14.42 (installs to /data/elnino_autoloader)",
+      "category": "Kernel & Exploits"
     }
   ]
 }
