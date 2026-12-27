@@ -82,6 +82,14 @@
       "asset": "^kstuff-14xx\\.elf$",
       "description": "Kernel payload with FPKG support - ONLY for firmware 14.00 to 14.42. Use the other entry on 13.60 and below",
       "category": "Kernel & Exploits"
+    },
+    {
+      "id": "legacyjb",
+      "name": "LegacyJB",
+      "repo": "Phoenixx1202/LegacyJB",
+      "asset": "^LegacyJB.*\\.elf$",
+      "description": "Jailbreak service for supported applications (targets FW 14.42 by default)",
+      "category": "Kernel & Exploits"
     }
   ]
 }
