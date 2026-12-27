@@ -82,28 +82,28 @@
     {
       "id": "kraken-mount",
       "name": "Kraken Mount",
-      "filename": "kraken-mount_v0.6.3.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.3/kraken-mount.elf",
+      "filename": "kraken-mount_v0.6.4.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.4/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount/releases",
-      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.3/kraken-mount.elf",
+      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.4/kraken-mount.elf",
       "description": "Minimalist PS5/PS4 game mounter and library manager (USB, SMB, FTP, NFS, NTFS), web UI",
-      "last_update": "2026-12-25",
-      "version": "v0.6.3",
+      "last_update": "2026-12-27",
+      "version": "v0.6.4",
       "category": "Files & Saves",
-      "checksum": "8c2eb7eeb850a2893e7966996d696d2f6ed1e931a59f4bcee4d769a1efba6778"
+      "checksum": "8b9fa93dc980b2db3f26bb2b8c39aff7e817b48885d3c1ca77e4677ea793a7bc"
     },
     {
       "id": "elnino-autoloader",
       "name": "ElNino Autoloader",
-      "filename": "elnino-autoloader_elnino-v1.0.6.elf",
-      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.6/eymenhuda-elninoautoloader.elf",
+      "filename": "elnino-autoloader_elnino-v1.0.7.elf",
+      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.7/eymenhuda-elninoautoloader.elf",
       "source": "https://github.com/eymenhuda/elnino-autoloader/releases",
-      "source_direct": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.6/eymenhuda-elninoautoloader.elf",
+      "source_direct": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.7/eymenhuda-elninoautoloader.elf",
       "description": "Offline ElNino WebKit autoloader installer for PS5 FW 14.00-14.42 (installs to /data/elnino_autoloader)",
-      "last_update": "2026-12-26",
-      "version": "elnino-v1.0.6",
+      "last_update": "2026-12-27",
+      "version": "elnino-v1.0.7",
       "category": "Kernel & Exploits",
-      "checksum": "6769b9d98fea6404e05abab11ba4c0409256c0bb49d50ebb9fdc66578edeead7"
+      "checksum": "43b17b3bb177713469310ce7c7891b03273a78bf4c33eb5971d2440b1b028e81"
     },
     {
       "id": "kstuff-ng",
