@@ -90,6 +90,14 @@
       "asset": "^LegacyJB.*\\.elf$",
       "description": "Jailbreak service for supported applications (targets FW 14.42 by default)",
       "category": "Kernel & Exploits"
+    },
+    {
+      "id": "kstuff-ng-p2k",
+      "name": "kstuff-ng P2K (all FW)",
+      "repo": "Pharaoh2k/kstuff-ng-p2k",
+      "asset": "^kstuff-ng-p2k-.*\\.elf$",
+      "description": "Pharaoh2k fork of kstuff-ng: single kstuff.elf for FW 1.00-14.42, faster FPKG load on 14.20-14.42",
+      "category": "Kernel & Exploits"
     }
   ]
 }
