@@ -82,15 +82,15 @@
     {
       "id": "kraken-mount",
       "name": "Kraken Mount",
-      "filename": "kraken-mount_v0.6.4.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.4/kraken-mount.elf",
+      "filename": "kraken-mount_v0.6.5.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.5/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount/releases",
-      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.4/kraken-mount.elf",
+      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.5/kraken-mount.elf",
       "description": "Minimalist PS5/PS4 game mounter and library manager (USB, SMB, FTP, NFS, NTFS), web UI",
-      "last_update": "2026-12-27",
-      "version": "v0.6.4",
+      "last_update": "2026-12-30",
+      "version": "v0.6.5",
       "category": "Files & Saves",
-      "checksum": "8b9fa93dc980b2db3f26bb2b8c39aff7e817b48885d3c1ca77e4677ea793a7bc"
+      "checksum": "5584b31e0768d5ce2ff32e262fbc3610058c7a87521a5aadfdcb79f6719f7e98"
     },
     {
       "id": "elnino-autoloader",
@@ -160,15 +160,15 @@
     {
       "id": "leonida-ee",
       "name": "Leonida Enhanced Edition",
-      "filename": "leonida-ee_v3.3.0.elf",
-      "url": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.3.0/leonida-ee.elf",
+      "filename": "leonida-ee_v3.4.0.elf",
+      "url": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.4.0/leonida-ee.elf",
       "source": "https://github.com/lowbit/leonida-enhanced-edition/releases",
-      "source_direct": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.3.0/leonida-ee.elf",
+      "source_direct": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.4.0/leonida-ee.elf",
       "description": "GTA VI fixes and quality of life payload (options in the game's Settings)",
-      "last_update": "2026-12-29",
-      "version": "v3.3.0",
+      "last_update": "2026-12-30",
+      "version": "v3.4.0",
       "category": "Game Enhancements",
-      "checksum": "2b5f722c35714040c2579df8f7e87d2df67335a590d17cfb5606489c7667d67c"
+      "checksum": "5994fbde04a2a5e1a50f6e4f4d50e375d262ebe34827c6572c6fc8f7f4e029d1"
     },
     {
       "id": "vicetuner",
@@ -186,15 +186,15 @@
     {
       "id": "openleonidamenu",
       "name": "OpenLeonidaMenu",
-      "filename": "openleonidamenu_v0.7.0-menu.elf",
-      "url": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.7.0-menu/OpenLeonidaMenu-v0.7.0-e3912cf6.elf",
+      "filename": "openleonidamenu_v0.8.0-menu.elf",
+      "url": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.8.0-menu/OpenLeonidaMenu-v0.8.0-7f296527.elf",
       "source": "https://github.com/jamesst20/OpenLeonidaMenu/releases",
-      "source_direct": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.7.0-menu/OpenLeonidaMenu-v0.7.0-e3912cf6.elf",
+      "source_direct": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.8.0-menu/OpenLeonidaMenu-v0.8.0-7f296527.elf",
       "description": "GTA VI in-game mod menu (player models, vehicles, weapons, themes, quick wheel)",
-      "last_update": "2026-12-29",
-      "version": "v0.7.0-menu",
+      "last_update": "2026-12-30",
+      "version": "v0.8.0-menu",
       "category": "Game Enhancements",
-      "checksum": "71c1aca9216b83a59f5c8c79890900c29808686980c0692ceb556b692f7ecc79"
+      "checksum": "7aea0b4f12e81556925fbd241cbe481cd59e29ee269b42af9479e0d4bdf4e483"
     }
   ]
 }
