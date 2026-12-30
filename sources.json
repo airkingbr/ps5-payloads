@@ -106,6 +106,22 @@
       "asset": "^leonida-ee\\.elf$",
       "description": "GTA VI fixes and quality of life payload (options in the game's Settings)",
       "category": "Game Enhancements"
+    },
+    {
+      "id": "vicetuner",
+      "name": "ViceTuner",
+      "repo": "HSgod/ViceTuner",
+      "asset": "^ViceTuner_.*\\.elf$",
+      "description": "GTA VI tuner: FPS cap/unlock, frame gen, VRR LFC and graphics tweaks via web UI",
+      "category": "Game Enhancements"
+    },
+    {
+      "id": "openleonidamenu",
+      "name": "OpenLeonidaMenu",
+      "repo": "jamesst20/OpenLeonidaMenu",
+      "asset": "^OpenLeonidaMenu-(?!.*-base\\.elf$).*\\.elf$",
+      "description": "GTA VI in-game mod menu (player models, vehicles, weapons, themes, quick wheel)",
+      "category": "Game Enhancements"
     }
   ]
 }
