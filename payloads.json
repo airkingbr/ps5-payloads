@@ -169,6 +169,32 @@
       "version": "v3.3.0",
       "category": "Game Enhancements",
       "checksum": "2b5f722c35714040c2579df8f7e87d2df67335a590d17cfb5606489c7667d67c"
+    },
+    {
+      "id": "vicetuner",
+      "name": "ViceTuner",
+      "filename": "vicetuner_v2.4.4.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.4/ViceTuner_v2.4.4.elf",
+      "source": "https://github.com/HSgod/ViceTuner/releases",
+      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.4/ViceTuner_v2.4.4.elf",
+      "description": "GTA VI tuner: FPS cap/unlock, frame gen, VRR LFC and graphics tweaks via web UI",
+      "last_update": "2026-12-26",
+      "version": "v2.4.4",
+      "category": "Game Enhancements",
+      "checksum": "ec3637ce619dadb31b15e117c5bb8e8ac5e974dfebf4fa6d5f79ea151549447c"
+    },
+    {
+      "id": "openleonidamenu",
+      "name": "OpenLeonidaMenu",
+      "filename": "openleonidamenu_v0.7.0-menu.elf",
+      "url": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.7.0-menu/OpenLeonidaMenu-v0.7.0-e3912cf6.elf",
+      "source": "https://github.com/jamesst20/OpenLeonidaMenu/releases",
+      "source_direct": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.7.0-menu/OpenLeonidaMenu-v0.7.0-e3912cf6.elf",
+      "description": "GTA VI in-game mod menu (player models, vehicles, weapons, themes, quick wheel)",
+      "last_update": "2026-12-29",
+      "version": "v0.7.0-menu",
+      "category": "Game Enhancements",
+      "checksum": "71c1aca9216b83a59f5c8c79890900c29808686980c0692ceb556b692f7ecc79"
     }
   ]
 }
