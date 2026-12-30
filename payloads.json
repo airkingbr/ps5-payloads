@@ -156,6 +156,19 @@
       "version": "v1.06-p2k.3",
       "category": "Kernel & Exploits",
       "checksum": "1d159290460f1701d7f35a5871ed5e28db05f7d7f0705471a773aa7a2da05a3d"
+    },
+    {
+      "id": "leonida-ee",
+      "name": "Leonida Enhanced Edition",
+      "filename": "leonida-ee_v3.3.0.elf",
+      "url": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.3.0/leonida-ee.elf",
+      "source": "https://github.com/lowbit/leonida-enhanced-edition/releases",
+      "source_direct": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.3.0/leonida-ee.elf",
+      "description": "GTA VI fixes and quality of life payload (options in the game's Settings)",
+      "last_update": "2026-12-29",
+      "version": "v3.3.0",
+      "category": "Game Enhancements",
+      "checksum": "2b5f722c35714040c2579df8f7e87d2df67335a590d17cfb5606489c7667d67c"
     }
   ]
 }
