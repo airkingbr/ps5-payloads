@@ -98,6 +98,14 @@
       "asset": "^kstuff-ng-p2k-.*\\.elf$",
       "description": "Pharaoh2k fork of kstuff-ng: single kstuff.elf for FW 1.00-14.42, faster FPKG load on 14.20-14.42",
       "category": "Kernel & Exploits"
+    },
+    {
+      "id": "leonida-ee",
+      "name": "Leonida Enhanced Edition",
+      "repo": "lowbit/leonida-enhanced-edition",
+      "asset": "^leonida-ee\\.elf$",
+      "description": "GTA VI fixes and quality of life payload (options in the game's Settings)",
+      "category": "Game Enhancements"
     }
   ]
 }
