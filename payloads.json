@@ -147,15 +147,15 @@
     {
       "id": "kstuff-ng-p2k",
       "name": "kstuff-ng P2K (all FW)",
-      "filename": "kstuff-ng-p2k_v1.06-p2k.3.elf",
-      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.3/kstuff-ng-p2k-1.06.3.elf",
+      "filename": "kstuff-ng-p2k_v1.06-p2k.4.elf",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
       "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases",
-      "source_direct": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.3/kstuff-ng-p2k-1.06.3.elf",
+      "source_direct": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
       "description": "Pharaoh2k fork of kstuff-ng: single kstuff.elf for FW 1.00-14.42, faster FPKG load on 14.20-14.42",
-      "last_update": "2026-12-29",
-      "version": "v1.06-p2k.3",
+      "last_update": "2026-12-31",
+      "version": "v1.06-p2k.4",
       "category": "Kernel & Exploits",
-      "checksum": "1d159290460f1701d7f35a5871ed5e28db05f7d7f0705471a773aa7a2da05a3d"
+      "checksum": "641ddeeef7ba2db8627874e73d2392121690eeed76d84ee203a7d26092cd6838"
     },
     {
       "id": "leonida-ee",
@@ -195,6 +195,19 @@
       "version": "v0.8.0-menu",
       "category": "Game Enhancements",
       "checksum": "7aea0b4f12e81556925fbd241cbe481cd59e29ee269b42af9479e0d4bdf4e483"
+    },
+    {
+      "id": "kstuff-14xx-fenix46",
+      "name": "ElKerninoStuff (kstuff 14.xx Fenix46)",
+      "filename": "kstuff-14xx-fenix46_v0.1.9.elf",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.9/kstuff.elf",
+      "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases",
+      "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.9/kstuff.elf",
+      "description": "Fenix46 kstuff-ng fork - ONLY for firmware 14.xx (ElKerninoStuff)",
+      "last_update": "2026-12-30",
+      "version": "v0.1.9",
+      "category": "Kernel & Exploits",
+      "checksum": "c5bcd8141fb73ff896644a597ef502380f4c5a3631ca7032f7b27b13a111117b"
     }
   ]
 }
