@@ -122,6 +122,14 @@
       "asset": "^OpenLeonidaMenu-(?!.*-base\\.elf$).*\\.elf$",
       "description": "GTA VI in-game mod menu (player models, vehicles, weapons, themes, quick wheel)",
       "category": "Game Enhancements"
+    },
+    {
+      "id": "kstuff-14xx-fenix46",
+      "name": "ElKerninoStuff (kstuff 14.xx Fenix46)",
+      "repo": "Fenix46/kstuff-ng-14.xx",
+      "asset": "^kstuff\\.elf$",
+      "description": "Fenix46 kstuff-ng fork - ONLY for firmware 14.xx (ElKerninoStuff)",
+      "category": "Kernel & Exploits"
     }
   ]
 }
