@@ -30,15 +30,15 @@
     {
       "id": "ps5-mvfg",
       "name": "FGNG (ex ps5-mvfg)",
-      "filename": "ps5-mvfg_v1.0.0.elf",
-      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
+      "filename": "ps5-mvfg_v1.0.1.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1.elf",
       "source": "https://github.com/Swordpdf/ps5-fgng/releases",
-      "source_direct": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
+      "source_direct": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1.elf",
       "description": "Frame generation for PS5/PS5 Pro (30 -> 60, 40 -> 120 fps), MOTION and FSR3, settings in game menu. Replaces ps5-mvfg (do not run both)",
-      "last_update": "2026-12-19",
-      "version": "v1.0.0",
+      "last_update": "2026-12-31",
+      "version": "v1.0.1",
       "category": "Game Enhancements",
-      "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156"
+      "checksum": "b0c908816b1eb69a176b6e890b55debd07c4fa62d721468c072d7680b0b4ff22"
     },
     {
       "id": "nexhen",
@@ -199,15 +199,15 @@
     {
       "id": "kstuff-14xx-fenix46",
       "name": "ElKerninoStuff (kstuff 14.xx Fenix46)",
-      "filename": "kstuff-14xx-fenix46_v0.1.9.elf",
-      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.9/kstuff.elf",
+      "filename": "kstuff-14xx-fenix46_v0.2.0.elf",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.2.0/kstuff.elf",
       "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases",
-      "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.9/kstuff.elf",
+      "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.2.0/kstuff.elf",
       "description": "Fenix46 kstuff-ng fork - ONLY for firmware 14.xx (ElKerninoStuff)",
-      "last_update": "2026-12-30",
-      "version": "v0.1.9",
+      "last_update": "2026-12-31",
+      "version": "v0.2.0",
       "category": "Kernel & Exploits",
-      "checksum": "c5bcd8141fb73ff896644a597ef502380f4c5a3631ca7032f7b27b13a111117b"
+      "checksum": "07805360bf759b0761520ba1f90ba7e32347a8776b5739edc49318e1af162e68"
     }
   ]
 }
