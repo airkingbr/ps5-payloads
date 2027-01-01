@@ -186,15 +186,15 @@
     {
       "id": "openleonidamenu",
       "name": "OpenLeonidaMenu",
-      "filename": "openleonidamenu_v0.8.1-menu.elf",
-      "url": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.8.1-menu/OpenLeonidaMenu-v0.8.1-f03d22a82.elf",
+      "filename": "openleonidamenu_v0.8.3-menu.elf",
+      "url": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.8.3-menu/OpenLeonidaMenu-v0.8.3-08654e2.elf",
       "source": "https://github.com/jamesst20/OpenLeonidaMenu/releases",
-      "source_direct": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.8.1-menu/OpenLeonidaMenu-v0.8.1-f03d22a82.elf",
+      "source_direct": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.8.3-menu/OpenLeonidaMenu-v0.8.3-08654e2.elf",
       "description": "GTA VI in-game mod menu (player models, vehicles, weapons, themes, quick wheel)",
-      "last_update": "2026-12-31",
-      "version": "v0.8.1-menu",
+      "last_update": "2027-01-01",
+      "version": "v0.8.3-menu",
       "category": "Game Enhancements",
-      "checksum": "8162cce0c0c7d6e8f9bb1ab5b58c80441ddc3098c2b109f1feacadf328d121b1"
+      "checksum": "15c590a9d68d272b67d9a3426bdfc4d0360528b38923fbab776f63fdf2f26e8e"
     },
     {
       "id": "kstuff-14xx-fenix46",
