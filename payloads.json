@@ -30,15 +30,15 @@
     {
       "id": "ps5-mvfg",
       "name": "FGNG (ex ps5-mvfg)",
-      "filename": "ps5-mvfg_v1.0.1.elf",
-      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1.elf",
+      "filename": "ps5-mvfg_v1.0.2.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.2/ps5-fg-ng-1.0.2.elf",
       "source": "https://github.com/Swordpdf/ps5-fgng/releases",
-      "source_direct": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1.elf",
+      "source_direct": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.2/ps5-fg-ng-1.0.2.elf",
       "description": "Frame generation for PS5/PS5 Pro (30 -> 60, 40 -> 120 fps), MOTION and FSR3, settings in game menu. Replaces ps5-mvfg (do not run both)",
-      "last_update": "2026-12-31",
-      "version": "v1.0.1",
+      "last_update": "2027-01-02",
+      "version": "v1.0.2",
       "category": "Game Enhancements",
-      "checksum": "b0c908816b1eb69a176b6e890b55debd07c4fa62d721468c072d7680b0b4ff22"
+      "checksum": "1fb5ae5dac82777bfd4d4514d216dad17026e6695a8d47f63412e0585f089f84"
     },
     {
       "id": "nexhen",
